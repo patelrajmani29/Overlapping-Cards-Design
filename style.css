@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Boxes{
+    height: 100vh;
+    width: 100%;
+    margin: 55px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.b1{
+    height: 250px;
+    width: 400px;
+
+    border-radius: 20px;
+
+    background:linear-gradient(rgb(224, 143, 36), rgb(216, 82, 136));
+    position: relative;
+
+    color: white;
+
+    border-radius: 15px;
+    transform: rotateX(30deg) skew(45deg, -18deg);
+
+    display:flex;
+    color: white;
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.b1 h6{
+  margin: 20px 0 0 20px;
+}
+
+.b1 .f1{
+    margin: 0 0 20px 20px;
+}
+
+.b2{
+    height: 250px;
+    width: 400px;
+
+    z-index: 1;
+    border-radius: 20px;
+
+    background:linear-gradient(rgb(167, 88, 220), rgb(53, 5, 135));
+    position: absolute;
+
+    left: 90px;
+    top: -100px;
+
+    display:flex;
+    color: white;
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.b2 h6{
+  margin: 20px 0 0 20px;
+}
+
+.b2 .f1{
+    margin: 0 0 20px 20px;
+}
+
+.b3{
+    height: 250px;
+    width: 400px;
+
+    z-index: 2;
+    border-radius: 20px;
+
+    background:linear-gradient(#6871ebf6, rgb(6, 213, 203));
+    position: absolute;
+
+    left: 85px;
+    top: -100px;
+
+
+    display:flex;
+    color: white;
+
+    flex-direction: column;
+    justify-content: space-between;
+
+} 
+
+.b3 h6{
+  margin: 20px 0 0 20px;
+}
+
+.b3 .f1{
+    margin: 0 0 20px 20px;
+}
+
+p{
+font-size: 12px;
+}
